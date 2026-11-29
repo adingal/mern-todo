@@ -66,3 +66,9 @@ export const DeleteIcon = (props: SVGProps<SVGSVGElement>) => (
     <path d='M10 11v6M14 11v6' />
   </Icon>
 )
+
+export const PlusIcon = (props: SVGProps<SVGSVGElement>) => (
+  <Icon {...props}>
+    <path d='M12 5v14M5 12h14' />
+  </Icon>
+)
