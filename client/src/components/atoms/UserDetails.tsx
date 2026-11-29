@@ -13,7 +13,7 @@ function UserDetails() {
           <p className='upcase font-bold font-heading'>{initials}</p>
         </div>
         <div>
-          <p className='capitalize text-neutral-400'>{user?.name}</p>
+          <p className='capitalize'>{user?.name}</p>
           <p className='text-neutral-500 text-xs'>{user?.email}</p>
         </div>
       </div>
