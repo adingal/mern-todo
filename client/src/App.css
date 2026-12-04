@@ -47,3 +47,18 @@ body {
 .input {
   @apply w-full h-12 lg:h-10 px-3 bg-transparent border border-rule rounded text-base lg:text-sm text-ink placeholder:text-neutral-500 transition-colors hover:border-neutral-500 focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent focus:border-accent;
 }
+
+@theme {
+  --animate-slide-down: slide-down 0.25s ease-out;
+
+  @keyframes slide-down {
+    from {
+      grid-template-rows: 0fr;
+      opacity: 0;
+    }
+    to {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+  }
+}
