@@ -16,7 +16,7 @@ function StatusMenu() {
 
   return (
     <nav
-      className='flex flex-col gap-2 mt-6 mb-4 lg:mb-0'
+      className='hidden lg:flex flex-col gap-2 mt-6 mb-4 lg:mb-0'
       aria-label='Task status'
     >
       {STATUSES.map(({ value, label }) => {
