@@ -5,7 +5,7 @@ export const formatDate = (iso?: string): string => {
   const date = new Date(iso)
   if (Number.isNaN(date.getTime())) return '—'
 
-  return new Intl.DateTimeFormat('en-GB', {
+  return new Intl.DateTimeFormat('en-PH', {
     month: 'short',
     day: 'numeric',
     year: 'numeric',

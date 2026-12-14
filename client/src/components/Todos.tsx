@@ -43,9 +43,18 @@ function Todos() {
 
   // Re-filters only when the list or the query changes
   const visibleTodos = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    if (!q) return todos
-    return todos.filter((todo) => todo.title.toLowerCase().includes(q))
+    const normalizedQuery = query.trim().toLowerCase()
+    const matches = normalizedQuery
+      ? todos.filter((todo) =>
+          todo.title.toLowerCase().includes(normalizedQuery),
+        )
+      : todos
+
+    // Copy first, because sort() mutates and `matches` can be the state array itself.
+    // ISO date strings compare correctly as text, so no Date parsing is needed.
+    return [...matches].sort((a, b) =>
+      (b.createdAt ?? '').localeCompare(a.createdAt ?? ''),
+    )
   }, [todos, query])
 
   // Throws on failure, so the form shows the error.
