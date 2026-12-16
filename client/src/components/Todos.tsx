@@ -216,7 +216,7 @@ function Todos() {
                     <td className='py-3 px-4 whitespace-nowrap'>
                       {formatDate(todo.createdAt)}
                     </td>
-                    <td className='py-3 text-right'>
+                    <td className='py-3 px-4 text-right'>
                       <div className='flex flex-row items-center justify-start gap-2 lg:gap-4'>
                         <button
                           onClick={() => handleActionsBtn('edit', todo)}
