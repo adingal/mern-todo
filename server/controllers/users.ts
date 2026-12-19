@@ -148,10 +148,11 @@ export const createUser = async (
       status: 'success',
       data: {
         user: {
-          id: user.id,
+          _id: user._id,
           name: user.name,
           email: user.email,
           userType: user.userType,
+          createdAt: user.createdAt,
         },
       },
     })
