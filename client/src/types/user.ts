@@ -9,3 +9,8 @@ export interface User {
 
 export const USER_TYPES = ['user', 'admin'] as const
 export type UserType = (typeof USER_TYPES)[number]
+
+// Derived from User, so the fields are defined once. The password is only sent when adding.
+export type UserInput = Pick<User, 'name' | 'email' | 'userType'> & {
+  password?: string
+}
